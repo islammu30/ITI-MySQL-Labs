@@ -4,12 +4,12 @@ A collection of MySQL lab assignments and practical exercises completed as part 
 
 ## Labs
 
-| Lab | Topics |
-|---|---|
+| Lab   | Topics                                                                                       |
+| ----- | -------------------------------------------------------------------------------------------- |
 | Lab 1 | ERD Design, Database Creation, Table Mapping, Primary Keys, Foreign Keys, and Data Insertion |
-| Lab 2 | ALTER TABLE, Data Updates, SQL Queries, Views, and DELETE |
-| Lab 3 | Transactions, Built-in Functions, and JOIN Operations |
-| Lab 4 | Advanced SQL Concepts and Practical Database Exercises |
+| Lab 2 | ALTER TABLE, Data Updates, SQL Queries, Views, and DELETE                                    |
+| Lab 3 | Transactions, Built-in Functions, and JOIN Operations                                        |
+| Lab 4 | Stored Procedures, Functions, Triggers & Database Backup                                     |
 
 ## Technologies & Tools
 
